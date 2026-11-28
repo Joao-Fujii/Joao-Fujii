@@ -15,6 +15,7 @@ Sou um entusiasta de tecnologia dando meus primeiros passos na programação e c
 ### 🛠️ Tecnologias e Ferramentas
 Aqui estão as tecnologias que estou estudando e utilizando nos meus projetos atuais:
 
+- Javascript
 - HTML5
 - CSS3
 - Python
