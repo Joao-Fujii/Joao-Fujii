@@ -26,7 +26,7 @@ Aqui estão as tecnologias que estou estudando e utilizando nos meus projetos at
 
 ---
 
-## Hobbies
+### 🎨 Hobbies
 
 * Praticar karatê
 * Estudo piloto com Inteligência artificial
