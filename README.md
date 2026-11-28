@@ -26,6 +26,15 @@ Aqui estão as tecnologias que estou estudando e utilizando nos meus projetos at
 
 ---
 
+## Hobbies
+
+* Praticar karatê
+* Estudo piloto com Inteligência artificial
+* Leitura 
+* Cozinhar
+
+---
+
 ### 📫 Vamos nos conectar?
 
 - 📧 **E-mail:** joaofujii08@gmail.com
